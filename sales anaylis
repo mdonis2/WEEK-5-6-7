@@ -1,0 +1,35 @@
+package testing123;
+import java.util.Scanner;
+public class Testing123 {
+
+    public static void main(String[] args) {
+        System.out.println("Sales Anaylis");
+        System.out.println("============");
+        String name;
+        double sales=0;
+        double totalsales=0; 
+        int x;
+        int c=1;
+        Scanner i=new Scanner(System.in);
+        System.out.println("Enter Store Location ->");
+        name=i.next();
+        System.out.println("how many months do you want ->");
+        x=i.nextInt();
+        while(c<=x);
+        {
+            System.out.println("Enter the amount foe month #"+c+"->");
+            sales=i.nextDouble();
+            totalsales=AccSales(totalsales, sales);
+            c++;
+            
+        }
+        System.out.println("The total sales is ->"+totalsales);
+    }
+    public static double AccSales(double t, double s)
+    {
+        t=t+s;
+        return t;
+
+        
+    }
+   
